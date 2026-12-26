@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172c27">
+<title>Тұрақтылық — 30 күндік әдеттер</title>
+<style>
+:root{--bg:#f4f2ec;--card:#fffefa;--ink:#20332c;--muted:#78847d;--green:#1f7657;--green2:#e5f1e9;--gold:#b58c4b;--line:#e8e7df;--shadow:0 12px 34px rgba(29,48,39,.08)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.wrap{max-width:850px;margin:auto;padding:22px 16px 48px}
+.hero{background:linear-gradient(135deg,#172c27,#29483b);color:#f7f2e7;border-radius:26px;padding:28px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff20;border-radius:50%;right:-75px;top:-90px;box-shadow:0 0 0 25px #ffffff08,0 0 0 55px #ffffff06;pointer-events:none}
+.kicker{font-size:11px;letter-spacing:2px;color:#d7c59d;font-weight:700}
+.hero h1{font-size:clamp(30px,7vw,44px);margin:12px 0 7px}
+.hero p{margin:0;color:#d5dfd7;line-height:1.6}
+.hero-bottom{display:flex;align-items:end;justify-content:space-between;margin-top:26px;gap:12px}
+.hero-num{font-size:30px;font-weight:750;color:#e6d4a9}
+.hero-small{font-size:12px;color:#c7d3cb}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:25px}
+.stat span{font-size:12px;color:var(--muted)}
+.progress-card{margin-bottom:16px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.section-title{font-size:17px;font-weight:750}
+.muted{color:var(--muted);font-size:13px}
+.track{height:10px;background:#e9ece7;border-radius:99px;overflow:hidden;margin:12px 0 5px}
+.fill{height:100%;width:0;background:linear-gradient(90deg,#1f7657,#75a987);border-radius:99px;transition:width .25s}
+.daybar{display:flex;align-items:center;justify-content:space-between;margin:18px 0 14px}
+.daybar h2{font-size:22px;margin:0}
+.nav{display:flex;gap:8px}
+.btn{touch-action:manipulation;border:1px solid var(--line);background:#fffefa;color:var(--ink);border-radius:12px;padding:10px 15px;font-size:16px;font-weight:700;cursor:pointer;user-select:none}
+.btn:active{transform:scale(.96)}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.habit{display:flex;align-items:center;gap:15px;padding:17px;border:1px solid var(--line);border-radius:17px;background:#fffefa;margin:10px 0;transition:.2s;cursor:pointer;user-select:none}
+.habit:active{transform:scale(.99)}
+.habit.done{background:var(--green2);border-color:#c9dfd0}
+.habit-icon{width:44px;height:44px;display:grid;place-items:center;background:#f0eee5;border-radius:14px;font-size:21px;flex-shrink:0}
+.habit.done .habit-icon{background:#d4e8db}
+.habit-copy{flex:1}
+.habit-copy b{display:block;font-size:15px}
+.amount{font-size:20px;font-weight:750;color:var(--green);margin:3px 0}
+.habit-copy small{font-size:12px;color:var(--muted)}
+.check-box{width:28px;height:28px;border-radius:8px;border:2px solid #b8c2bc;display:grid;place-items:center;font-size:16px;font-weight:bold;color:white;background:white;flex-shrink:0;transition:.15s}
+.habit.done .check-box{background:var(--green);border-color:var(--green)}
+textarea{width:100%;min-height:82px;resize:vertical;border:1px solid var(--line);border-radius:13px;padding:12px;font:inherit;background:#fffefa;color:var(--ink);outline-color:var(--green);margin-top:10px}
+.calendar{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:14px}
+.date{touch-action:manipulation;border:1px solid var(--line);border-radius:12px;background:#f7f6f1;padding:12px 4px;text-align:center;font-weight:700;cursor:pointer;color:var(--ink);user-select:none}
+.date:active{transform:scale(.95)}
+.date.partial{background:#f4ead5;border-color:#e4d2aa}
+.date.complete{background:#1f7657;border-color:#1f7657;color:white}
+.date.active{outline:2px solid var(--gold);outline-offset:2px}
+.quote{background:#eee9dc;border-radius:18px;padding:18px;margin-top:16px;line-height:1.7;font-size:14px}
+.quote b{color:#85652f}
+.footer{text-align:center;color:var(--muted);font-size:11px;margin-top:22px}
+@media(max-width:520px){.wrap{padding:14px 12px 32px}.hero{padding:23px}.stats{gap:8px}.card{padding:14px}.stat strong{font-size:22px}.calendar{gap:6px}.date{padding:11px 2px}.habit{padding:14px;gap:11px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="kicker">30 КҮНДІК ЖЕКЕ БАҒДАРЛАМА</div>
+    <h1>Тұрақтылық</h1>
+    <p>Білім. Құран. Тәртіп.<br>Күн сайын аз болса да, үздіксіз алға.</p>
+    <div class="hero-bottom"><div><div class="hero-num">90 тапсырма</div><div class="hero-small">30 күн × 3 күнделікті әдет</div></div><div style="font-size:35px">☾</div></div>
+  </header>
+
+  <section class="stats">
+    <div class="card stat"><strong id="doneCount">0</strong><span>Орындалды</span></div>
+    <div class="card stat"><strong id="leftCount">90</strong><span>Қалды</span></div>
+    <div class="card stat"><strong id="percent">0%</strong><span>Жалпы нәтиже</span></div>
+  </section>
+
+  <section class="card progress-card">
+    <div class="row"><span class="section-title">Жалпы прогресс</span><span class="muted" id="progressLabel">0 / 90</span></div>
+    <div class="track"><div class="fill" id="progressFill"></div></div>
+    <div class="muted">Әр белгі — өз мақсатыңа жасаған бір қадамың.</div>
+  </section>
+
+  <section class="card">
+    <div class="daybar">
+      <div><div class="muted">КҮНДЕЛІКТІ БАҚЫЛАУ</div><h2 id="dayTitle">1-күн</h2></div>
+      <div class="nav">
+        <button type="button" class="btn" id="prev">←</button>
+        <button type="button" class="btn" id="next">→</button>
+      </div>
+    </div>
+    <div id="habits"></div>
+    <div class="row" style="margin-top:18px"><span class="section-title">Күннің қорытындысы</span><span class="muted" id="todayCount">0 / 3</span></div>
+    <textarea id="note" placeholder="Бүгінгі жетістігім, ойым немесе ескертпем..."></textarea>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <div class="row"><span class="section-title">30 күндік күнтізбе</span><span class="muted">Күнді таңдау үшін бас</span></div>
+    <div class="calendar" id="calendar"></div>
+    <div class="muted" style="margin-top:12px">🟢 Үш әдет те орындалды　 🟡 Жартылай орындалды　 ⚪ Әлі белгіленбеген</div>
+  </section>
+
+  <div class="quote"><b>Өзіңе беретін уәдең</b><br>«Мен көңіл-күйіме емес, мақсаттарыма сүйеніп әрекет етемін. Аз болса да, күн сайын жалғастырамын».</div>
+  <div class="footer">ТҰРАҚТЫЛЫҚ · 30 КҮН · ӨЗІҢНІҢ ДАМУ ЖОЛЫҢ</div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const habits = [
+    {icon:"📖", name:"Құран оқу", amount:"10 бет", desc:"Намаздардың арасында бөліп оқу."},
+    {icon:"📚", name:"Кітап оқу", amount:"60 минут", desc:"Күн сайын бір сағат білімге арнау."},
+    {icon:"✍️", name:"Араб тілі", amount:"5 сөз", desc:"5 жаңа сөзді жаттау және қайталау."}
+  ];
+
+  const KEY = "turaqtylyq-30-day-v1";
+  let data = {day: 1, checks: {}, notes: {}};
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (saved && typeof saved === "object") {
+      data = Object.assign(data, saved);
+    }
+  } catch (e) {}
+
+  data.day = Math.min(30, Math.max(1, Number(data.day) || 1));
+
+  const $ = id => document.getElementById(id);
+  const key = (d, i) => d + "-" + i;
+
+  function save() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(data));
+    } catch (e) {}
+  }
+
+  function isDone(d, i) {
+    return data.checks[key(d, i)] === true;
+  }
+
+  function render() {
+    $("dayTitle").textContent = data.day + "-күн";
+    $("prev").disabled = data.day === 1;
+    $("next").disabled = data.day === 30;
+    $("note").value = data.notes[data.day] || "";
+
+    $("habits").innerHTML = habits.map((h, i) => {
+      const done = isDone(data.day, i);
+      return `
+        <div class="habit ${done ? "done" : ""}" data-index="${i}" role="button" tabindex="0">
+          <div class="habit-icon">${h.icon}</div>
+          <div class="habit-copy">
+            <b>${h.name}</b>
+            <div class="amount">${h.amount}</div>
+            <small>${h.desc}</small>
+          </div>
+          <div class="check-box">${done ? "✓" : ""}</div>
+        </div>
+      `;
+    }).join("");
+
+    const total = Object.values(data.checks).filter(v => v === true).length;
+    const today = habits.filter((_, i) => isDone(data.day, i)).length;
+
+    $("doneCount").textContent = total;
+    $("leftCount").textContent = 90 - total;
+    $("percent").textContent = Math.round((total / 90) * 100) + "%";
+    $("progressLabel").textContent = total + " / 90";
+    $("progressFill").style.width = ((total / 90) * 100) + "%";
+    $("todayCount").textContent = today + " / 3";
+
+    $("calendar").innerHTML = Array.from({length: 30}, (_, n) => {
+      const d = n + 1;
+      const c = habits.filter((_, i) => isDone(d, i)).length;
+      return `<button type="button" class="date ${c === 3 ? "complete" : c > 0 ? "partial" : ""} ${d === data.day ? "active" : ""}" data-day="${d}">${d}</button>`;
+    }).join("");
+  }
+
+  $("habits").addEventListener("click", function(e) {
+    const card = e.target.closest(".habit[data-index]");
+    if (!card) return;
+    const idx = Number(card.dataset.index);
+    const k = key(data.day, idx);
+    data.checks[k] = !data.checks[k];
+    save();
+    render();
+  });
+
+  $("calendar").addEventListener("click", function(e) {
+    const btn = e.target.closest("button[data-day]");
+    if (!btn) return;
+    data.day = Number(btn.dataset.day);
+    save();
+    render();
+  });
+
+  $("prev").addEventListener("click", function() {
+    if (data.day > 1) {
+      data.day--;
+      save();
+      render();
+    }
+  });
+
+  $("next").addEventListener("click", function() {
+    if (data.day < 30) {
+      data.day++;
+      save();
+      render();
+    }
+  });
+
+  $("note").addEventListener("input", function(e) {
+    data.notes[data.day] = e.target.value;
+    save();
+  });
+
+  render();
+});
+</script>
+</body>
+</html>
